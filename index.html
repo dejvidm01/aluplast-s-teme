@@ -1658,21 +1658,21 @@ footer .opis{margin-top:18px;max-width:34ch}
         <div class="k-stavka"><span class="k-ikona"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s7-6.2 7-11.5A7 7 0 005 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span><div><small>Adresa</small><a href="https://maps.app.goo.gl/PxCAre2VVQo2GkKHA">Zvirovići 213, 88300 Čapljina</a></div></div>
       </div>
     </div>
-    <form class="obrazac" id="upit" novalidate>
+    <form class="obrazac" id="upit" name="upit" method="POST" data-netlify="true" netlify-honeypot="bot-field" novalidate><input type="hidden" name="form-name" value="upit"><input type="hidden" name="subject" value="Novi upit s aluplast.co"><p hidden><label>Ne ispunjavati <input name="bot-field"></label></p>
       <h3>Upit za ponudu</h3>
       <p>Odgovaramo u pravilu isti ili sljedeći radni dan.</p>
       <div class="red">
-        <label for="ime">Ime i prezime<input id="ime" autocomplete="name"></label>
-        <label for="tel">Telefon<input id="tel" type="tel" autocomplete="tel"></label>
+        <label for="ime">Ime i prezime<input id="ime" name="ime" autocomplete="name"></label>
+        <label for="tel">Telefon<input id="tel" name="tel" type="tel" autocomplete="tel"></label></div><div class="red"><label for="email">E-mail<input id="email" name="email" type="email" autocomplete="email"></label>
       </div>
       <div class="red">
-        <label for="mjesto">Mjesto objekta<input id="mjesto" placeholder="npr. Čapljina"></label>
-        <label for="vrsta">Vrsta radova<select id="vrsta"><option>Novogradnja</option><option>Zamjena stare stolarije</option><option>Adaptacija</option><option>Poslovni objekt</option></select></label>
+        <label for="mjesto">Mjesto objekta<input id="mjesto" name="mjesto" placeholder="npr. Čapljina"></label>
+        <label for="vrsta">Vrsta radova<select id="vrsta" name="vrsta"><option>Novogradnja</option><option>Zamjena stare stolarije</option><option>Adaptacija</option><option>Poslovni objekt</option></select></label>
       </div>
-      <label for="proizvod">Što vas zanima<select id="proizvod"><option>PVC prozori i vrata</option><option>ALU prozori i vrata</option><option>Klizne ili harmo stijene</option><option>Ulazna vrata</option><option>Grilje</option><option>Garažna vrata</option><option>Još nisam siguran/na</option></select></label>
+      <label for="proizvod">Što vas zanima<select id="proizvod" name="proizvod"><option>PVC prozori i vrata</option><option>ALU prozori i vrata</option><option>Klizne ili harmo stijene</option><option>Ulazna vrata</option><option>Grilje</option><option>Garažna vrata</option><option>Još nisam siguran/na</option></select></label>
       <div class="popis-u-obrascu" id="popis-obrazac"></div>
-      <label for="poruka">Poruka<textarea id="poruka" placeholder="Npr. kuća na kat, 12 prozora i dvoja balkonska vrata, ugradnja na proljeće"></textarea></label>
-      <label class="privola" for="privola"><input id="privola" type="checkbox"> Slažem se da ALU Plast koristi moje podatke samo za odgovor na ovaj upit.</label>
+      <label for="poruka">Poruka<textarea id="poruka" name="poruka" placeholder="Npr. kuća na kat, 12 prozora i dvoja balkonska vrata, ugradnja na proljeće"></textarea></label>
+      <label class="privola" for="privola"><input id="privola" name="privola" type="checkbox" value="da"> Slažem se da ALU Plast koristi moje podatke samo za odgovor na ovaj upit.</label>
       <button class="btn btn-plavi" type="submit">Pošaljite upit</button>
       <div class="status" id="status" role="status"></div>
     </form>
@@ -2610,21 +2610,21 @@ footer .opis{margin-top:18px;max-width:34ch}
         <div class="k-stavka"><span class="k-ikona"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s7-6.2 7-11.5A7 7 0 005 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span><div><small>Address</small><a href="https://maps.app.goo.gl/PxCAre2VVQo2GkKHA">Zvirovići 213, 88300 Čapljina</a></div></div>
       </div>
     </div>
-    <form class="obrazac" id="upit" novalidate>
+    <form class="obrazac" id="upit" name="upit" method="POST" data-netlify="true" netlify-honeypot="bot-field" novalidate><input type="hidden" name="form-name" value="upit"><input type="hidden" name="subject" value="Novi upit s aluplast.co"><p hidden><label>Ne ispunjavati <input name="bot-field"></label></p>
       <h3>Request a quote</h3>
       <p>We usually reply the same or the next working day.</p>
       <div class="red">
-        <label for="ime">Full name<input id="ime" autocomplete="name"></label>
-        <label for="tel">Phone<input id="tel" type="tel" autocomplete="tel"></label>
+        <label for="ime">Full name<input id="ime" name="ime" autocomplete="name"></label>
+        <label for="tel">Phone<input id="tel" name="tel" type="tel" autocomplete="tel"></label></div><div class="red"><label for="email">E-mail<input id="email" name="email" type="email" autocomplete="email"></label>
       </div>
       <div class="red">
-        <label for="mjesto">Project location<input id="mjesto" placeholder="e.g. Čapljina"></label>
-        <label for="vrsta">Type of work<select id="vrsta"><option>New build</option><option>Replacing old windows</option><option>Renovation</option><option>Commercial building</option></select></label>
+        <label for="mjesto">Project location<input id="mjesto" name="mjesto" placeholder="e.g. Čapljina"></label>
+        <label for="vrsta">Type of work<select id="vrsta" name="vrsta"><option>New build</option><option>Replacing old windows</option><option>Renovation</option><option>Commercial building</option></select></label>
       </div>
-      <label for="proizvod">What are you interested in<select id="proizvod"><option>PVC windows and doors</option><option>Aluminium windows and doors</option><option>Sliding or Harmo walls</option><option>Entrance door</option><option>Shutters</option><option>Garage doors</option><option>Not sure yet</option></select></label>
+      <label for="proizvod">What are you interested in<select id="proizvod" name="proizvod"><option>PVC windows and doors</option><option>Aluminium windows and doors</option><option>Sliding or Harmo walls</option><option>Entrance door</option><option>Shutters</option><option>Garage doors</option><option>Not sure yet</option></select></label>
       <div class="popis-u-obrascu" id="popis-obrazac"></div>
-      <label for="poruka">Message<textarea id="poruka" placeholder="E.g. two-storey house, 12 windows and two balcony doors, installation in spring"></textarea></label>
-      <label class="privola" for="privola"><input id="privola" type="checkbox"> I agree that ALU Plast may use my details only to reply to this enquiry.</label>
+      <label for="poruka">Message<textarea id="poruka" name="poruka" placeholder="E.g. two-storey house, 12 windows and two balcony doors, installation in spring"></textarea></label>
+      <label class="privola" for="privola"><input id="privola" name="privola" type="checkbox" value="da"> I agree that ALU Plast may use my details only to reply to this enquiry.</label>
       <button class="btn btn-plavi" type="submit">Send enquiry</button>
       <div class="status" id="status" role="status"></div>
     </form>
@@ -2674,7 +2674,7 @@ var T={
   NAZ:{prozor1:'Jednokrilni prozor',prozor2:'Dvokrilni prozor',balkon:'Balkonska vrata',klizna:'Klizna stijena',ulazna:'Ulazna vrata'},
   OTV:{zo:'zaokretno-otklopni',z:'zaokretni',o:'otklopni',f:'fiksni'},
   teh:{pvc:['82 mm ugradbena dubina','6 komora','3 brtve','Uw do 0,71 W/m²K','staklo do 52 mm'],t85vs:['okvir do 85 mm','krilo do 160 kg','Uw od 0,94 W/m²K'],t65vs:['ulazna vrata s termičkim prekidom','jedno- i dvokrilna'],t150:['ram 150 mm','srednji spoj 50 mm','Uw od 1,0 W/m²K'],t120:['ram 126 mm','2 do 4 krila','dvostruko ili trostruko staklo'],t85:['okvir 77 ili 85 mm','krilo 85 mm','ispuna do 71 mm'],t65:['okvir 65 ili 73 mm','krilo 73 mm','ispuna do 59 mm']},
-  forma:{ime:'Upišite ime i broj telefona da vas možemo nazvati.',privola:'Označite privolu za obradu podataka pa ponovno pošaljite upit.',ok:'Otvara se vaš program za e-poštu s pripremljenim upitom. Samo kliknite Pošalji. Ako se ništa ne otvori, pišite nam na info@aluplast.co ili nazovite +387 63 321 630.',subj:'Upit za ponudu – ',lbl:['Ime i prezime','Telefon','Mjesto objekta','Vrsta radova','Što me zanima','Poruka']},
+  forma:{ime:'Upišite ime i broj telefona da vas možemo nazvati.',privola:'Označite privolu za obradu podataka pa ponovno pošaljite upit.',ok:'Šaljem upit…',hvala:'Hvala! Vaš upit je poslan. Javit ćemo vam se telefonom ili e-mailom, u pravilu isti ili sljedeći radni dan.',greska:'Upit se nije uspio poslati. Pokušajte ponovo ili nas nazovite na +387 63 321 630.',subj:'Upit za ponudu – ',lbl:['Ime i prezime','Telefon','Mjesto objekta','Vrsta radova','Što me zanima','Poruka']},
   loc:'hr-HR',
   naslovi:{pocetna:['ALU Plast Čapljina · PVC i ALU stolarija po mjeri','PVC stolarija Salamander bluEvolution 82 i ALU stolarija FEAL. Prozori, vrata, klizne stijene i grilje po mjeri. 1.000+ projekata, 10 godina jamstva.'],proizvodi:['Proizvodi: prozori, vrata, klizne stijene i grilje · ALU Plast','PVC i ALU prozori, ulazna i balkonska vrata, klizne i harmo stijene, grilje i garažna vrata po mjeri. Čapljina, BiH, Hrvatska i EU.'],'pvc-program':['PVC prozori Salamander bluEvolution 82 · ALU Plast Čapljina','PVC stolarija Salamander bluEvolution 82: 6 komora, 82 mm, Uw do 0,71 W/m²K, do 47 dB, RC 2. Sve boje RAL karte.'],'alu-program':['ALU stolarija FEAL: prozori, vrata i klizne stijene · ALU Plast','FEAL aluminijski sustavi Termo 65, Termo 85, Termo 120, Termo 150, INOWA, Harmo i grilje. Topli profili u svim RAL bojama.'],reference:['Reference: objekti s našom stolarijom · ALU Plast','Kuće, stambene zgrade, hoteli i vinarije s PVC i ALU stolarijom ALU Plast. Više od 1.000 završenih projekata.'],'o-nama':['O nama: od 1995. u stolariji · ALU Plast Zvirovići, Čapljina','Od male radionice 1995. do proizvodnog pogona u Zvirovićima. Izrada i ugradnja PVC i ALU stolarije, 10 godina jamstva.'],kontakt:['Kontakt i besplatna izmjera · ALU Plast Čapljina','Zatražite ponudu za PVC i ALU stolariju. Izmjera na terenu bez naknade. Zvirovići 213, Čapljina. +387 63 321 630.']}
  },
@@ -2682,7 +2682,7 @@ var T={
   NAZ:{prozor1:'Single-sash window',prozor2:'Double-sash window',balkon:'Balcony door',klizna:'Sliding wall',ulazna:'Entrance door'},
   OTV:{zo:'tilt and turn',z:'turn',o:'tilt',f:'fixed'},
   teh:{pvc:['82 mm installation depth','6 chambers','3 seals','Uw down to 0.71 W/m²K','glazing up to 52 mm'],t85vs:['frame up to 85 mm','sash up to 160 kg','Uw from 0.94 W/m²K'],t65vs:['thermally broken entrance door','single and double leaf'],t150:['150 mm frame','50 mm interlock','Uw from 1.0 W/m²K'],t120:['126 mm frame','2 to 4 sashes','double or triple glazing'],t85:['77 or 85 mm frame','85 mm sash','infill up to 71 mm'],t65:['65 or 73 mm frame','73 mm sash','infill up to 59 mm']},
-  forma:{ime:'Please enter your name and phone number so we can call you back.',privola:'Please tick the data processing consent and send your enquiry again.',ok:'Your email app is opening with the enquiry ready. Just press Send. If nothing opens, write to info@aluplast.co or call +387 63 321 630.',subj:'Quote request – ',lbl:['Name','Phone','Project location','Type of work','Interested in','Message']},
+  forma:{ime:'Please enter your name and phone number so we can call you back.',privola:'Please tick the data processing consent and send your enquiry again.',ok:'Sending your enquiry…',hvala:'Thank you! Your enquiry has been sent. We will get back to you by phone or email, usually the same or next working day.',greska:'Your enquiry could not be sent. Please try again or call us on +387 63 321 630.',subj:'Quote request – ',lbl:['Name','Phone','Project location','Type of work','Interested in','Message']},
   loc:'en-GB',
   naslovi:{pocetna:['ALU Plast · Made-to-measure PVC and aluminium windows and doors','Salamander bluEvolution 82 PVC and FEAL aluminium windows, doors, sliding walls and shutters, made to measure in Čapljina. 1,000+ projects, 10-year warranty.'],proizvodi:['Products: windows, doors, sliding walls and shutters · ALU Plast','Made-to-measure PVC and aluminium windows, entrance and balcony doors, sliding and folding walls, shutters and garage doors.'],'pvc-program':['Salamander bluEvolution 82 PVC windows · ALU Plast','Salamander bluEvolution 82 PVC system: 6 chambers, 82 mm depth, Uw down to 0.71 W/m²K, up to 47 dB, RC 2. Any RAL colour.'],'alu-program':['FEAL aluminium windows, doors and sliding walls · ALU Plast','FEAL aluminium systems Termo 65, Termo 85, Termo 120, Termo 150, INOWA, Harmo and shutters. Thermally broken profiles in any RAL colour.'],reference:['Projects featuring our windows and doors · ALU Plast','Houses, apartment buildings, hotels and wineries with ALU Plast PVC and aluminium joinery. More than 1,000 completed projects.'],'o-nama':['About us: in joinery since 1995 · ALU Plast','From a small workshop in 1995 to our own production plant in Zvirovići. PVC and aluminium joinery with a 10-year warranty.'],kontakt:['Contact and free survey · ALU Plast','Request a quote for PVC or aluminium windows and doors. Free on-site survey. Zvirovići 213, Čapljina, Bosnia and Herzegovina.']}
  }
@@ -3114,7 +3114,7 @@ document.getElementById('upit').addEventListener('submit',function(e){
     s.textContent=f.ok;
     var v=function(id){var e=document.getElementById(id);return e?e.value.trim():''};
     var tijelo=[[f.lbl[0],ime],[f.lbl[1],tel],[f.lbl[2],v('mjesto')],[f.lbl[3],v('vrsta')],[f.lbl[4],v('proizvod')]].map(function(x){return x[0]+': '+x[1]}).join('\n')+'\n\n'+f.lbl[5]+':\n'+v('poruka');
-    window.location.href='mailto:info@aluplast.co?subject='+encodeURIComponent(f.subj+ime)+'&body='+encodeURIComponent(tijelo);
+    var p=new URLSearchParams({'form-name':'upit',subject:f.subj+ime,ime:ime,tel:tel,email:v('email'),mjesto:v('mjesto'),vrsta:v('vrsta'),proizvod:v('proizvod'),poruka:v('poruka'),privola:'da'});fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:p.toString()}).then(function(r){if(!r.ok)throw 0;s.textContent=f.hvala;document.getElementById('upit').reset()}).catch(function(){s.textContent=f.greska});
   }
   s.classList.add('vidljiv');
 });
