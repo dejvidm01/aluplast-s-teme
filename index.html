@@ -444,6 +444,13 @@ td{color:var(--tekst2)}
 
 /* O nama */
 .onama-slike{position:relative}
+.pogon-traka{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:18px;margin-top:clamp(36px,5vw,60px)}
+.pogon-traka figure{margin:0;position:relative;border-radius:var(--r);overflow:hidden}
+.pogon-traka img{width:100%;height:100%;aspect-ratio:4/3;object-fit:cover;transition:transform .8s}
+.pogon-traka figure:hover img{transform:scale(1.05)}
+.pogon-traka figcaption{position:absolute;left:14px;bottom:14px;background:rgba(5,20,60,.72);backdrop-filter:blur(6px);color:#fff;font-size:.8rem;font-weight:600;padding:7px 12px;border-radius:999px}
+.pogon-traka.tri{grid-template-columns:repeat(3,1fr)}
+@media (max-width:760px){.pogon-traka,.pogon-traka.tri{grid-template-columns:1fr 1fr}.pogon-traka figure:first-child{grid-column:1/-1}}
 .onama-slike img{border-radius:20px;width:100%;aspect-ratio:4/3.3;object-fit:cover}
 .onama-slike .mala{position:absolute;right:-24px;bottom:-32px;width:46%;aspect-ratio:1;border:6px solid #fff;box-shadow:0 20px 40px -20px rgba(5,20,60,.4)}
 @media (max-width:900px){.onama-slike .mala{right:12px}}
@@ -845,6 +852,7 @@ footer .opis{margin-top:18px;max-width:34ch}
       <div class="broj"><b><span data-broj="10">10</span><em> god.</em></b><span>jamstva na profile i na ugradnju</span></div>
       <div class="broj"><b style="font-size:clamp(1.7rem,2.8vw,2.4rem);line-height:1.25">BiH<em> · </em>HR<em> · </em>EU</b><span>područje na kojem izvodimo radove</span></div>
     </div>
+    <div class="pogon-traka pojava"><figure><img loading="lazy" decoding="async" src="/img/r/pogon_1.webp" alt="Proizvodni pogon ALU Plast u Zvirovićima" width="1400" height="1050" srcset="/img/r/pogon_1-800.webp 800w, /img/r/pogon_1.webp 1400w" sizes="(max-width: 760px) 100vw, 40vw"><figcaption>Pogon u Zvirovićima</figcaption></figure><figure><img loading="lazy" decoding="async" src="/img/r/pogon_2.webp" alt="Izrada ALU prozora u pogonu" width="1400" height="1050" srcset="/img/r/pogon_2-800.webp 800w, /img/r/pogon_2.webp 1400w" sizes="(max-width: 760px) 100vw, 40vw"><figcaption>Izrada po mjeri</figcaption></figure><figure><img loading="lazy" decoding="async" src="/img/r/pogon_3.webp" alt="Strojna obrada aluminijskih profila" width="1400" height="1050" srcset="/img/r/pogon_3-800.webp 800w, /img/r/pogon_3.webp 1400w" sizes="(max-width: 760px) 100vw, 40vw"><figcaption>Obrada profila</figcaption></figure></div>
   </div>
 </section>
 
@@ -1535,7 +1543,7 @@ footer .opis{margin-top:18px;max-width:34ch}
 <!-- ============ O NAMA ============ -->
 <div class="stranica" data-ruta="o-nama">
 <section class="podglava">
-  <img loading="lazy" decoding="async" src="/img/r/z3_4.webp" alt="" width="1400" height="806" srcset="/img/r/z3_4-800.webp 800w, /img/r/z3_4.webp 1400w" sizes="(max-width: 760px) 100vw, 60vw">
+  <img loading="lazy" decoding="async" src="/img/r/pogon_4.webp" alt="" width="1400" height="1050" srcset="/img/r/pogon_4-800.webp 800w, /img/r/pogon_4.webp 1400w" sizes="(max-width: 760px) 100vw, 60vw">
   <div class="wrap">
     <div class="mrvice"><a href="/">Naslovnica</a> / O nama</div>
     <h1>Od male radionice do proizvodnog pogona u Zvirovićima.</h1>
@@ -1545,8 +1553,8 @@ footer .opis{margin-top:18px;max-width:34ch}
 <section class="sekcija">
   <div class="wrap dvostupac">
     <div class="onama-slike pojava">
-      <img loading="lazy" decoding="async" src="/img/r/z5_3.webp" alt="Stambena zgrada u Čapljini sa stolarijom ALU Plast" width="1400" height="830" srcset="/img/r/z5_3-800.webp 800w, /img/r/z5_3.webp 1400w" sizes="(max-width: 760px) 100vw, 60vw">
-      <img loading="lazy" decoding="async" class="mala" src="/img/r/brijesta_5.webp" alt="Terasa sa staklenom ogradom" width="1400" height="936" srcset="/img/r/brijesta_5-800.webp 800w, /img/r/brijesta_5.webp 1400w" sizes="(max-width: 760px) 100vw, 60vw">
+      <img loading="lazy" decoding="async" src="/img/r/pogon_5.webp" alt="Proizvodni pogon ALU Plast u Zvirovićima" width="1400" height="1050" srcset="/img/r/pogon_5-800.webp 800w, /img/r/pogon_5.webp 1400w" sizes="(max-width: 760px) 100vw, 60vw">
+      <img loading="lazy" decoding="async" class="mala" src="/img/r/pogon_6.webp" alt="Izrada ALU prozora na radnom stolu" width="1400" height="1050" srcset="/img/r/pogon_6-800.webp 800w, /img/r/pogon_6.webp 1400w" sizes="(max-width: 760px) 100vw, 60vw">
     </div>
     <div class="pojava">
       <span class="nadnaslov">Naša priča</span>
@@ -1575,6 +1583,15 @@ footer .opis{margin-top:18px;max-width:34ch}
       <li><span class="god">Sustavi</span><h3>Salamander i FEAL</h3><p>PVC sustav bluEvolution 82 preko Valma i FEAL aluminijski sustavi, uz okove Roto i Siegenia.</p></li>
       <li><span class="god">Danas</span><h3>1.000+ projekata</h3><p>Kuće, zgrade, hoteli i poslovni objekti u BiH, Hrvatskoj i Europskoj uniji, uz 10 godina jamstva.</p></li>
     </ol>
+  </div>
+</section>
+<section class="sekcija sivo">
+  <div class="wrap">
+    <div class="glava-sekcije pojava">
+      <div><span class="nadnaslov">Naš pogon</span><h2>Svaki prozor nastaje pod našim krovom.</h2></div>
+      <p class="uvod">U pogonu u Zvirovićima režemo, spajamo i ostakljujemo PVC i ALU stolariju. Na jednom mjestu su skladište profila, strojevi i montažne linije.</p>
+    </div>
+    <div class="pogon-traka tri pojava" style="margin-top:0"><figure><img loading="lazy" decoding="async" src="/img/r/pogon_7.webp" alt="Montaža ALU okvira u pogonu" width="1400" height="1050" srcset="/img/r/pogon_7-800.webp 800w, /img/r/pogon_7.webp 1400w" sizes="(max-width: 760px) 100vw, 40vw"><figcaption>Montaža okvira</figcaption></figure><figure><img loading="lazy" decoding="async" src="/img/r/pogon_8.webp" alt="Skladište aluminijskih i PVC profila" width="1400" height="1050" srcset="/img/r/pogon_8-800.webp 800w, /img/r/pogon_8.webp 1400w" sizes="(max-width: 760px) 100vw, 40vw"><figcaption>Skladište profila</figcaption></figure><figure><img loading="lazy" decoding="async" src="/img/r/pogon_9.webp" alt="Gotovi PVC prozori spremni za isporuku" width="1400" height="1050" srcset="/img/r/pogon_9-800.webp 800w, /img/r/pogon_9.webp 1400w" sizes="(max-width: 760px) 100vw, 40vw"><figcaption>Spremno za isporuku</figcaption></figure></div>
   </div>
 </section>
 <section class="sekcija">
@@ -1798,6 +1815,7 @@ footer .opis{margin-top:18px;max-width:34ch}
       <div class="broj"><b><span data-broj="10">10</span><em> yrs</em></b><span>warranty on profiles and installation</span></div>
       <div class="broj"><b style="font-size:clamp(1.7rem,2.8vw,2.4rem);line-height:1.25">BiH<em> · </em>HR<em> · </em>EU</b><span>where we carry out installations</span></div>
     </div>
+    <div class="pogon-traka pojava"><figure><img loading="lazy" decoding="async" src="/img/r/pogon_1.webp" alt="ALU Plast production plant in Zvirovići" width="1400" height="1050" srcset="/img/r/pogon_1-800.webp 800w, /img/r/pogon_1.webp 1400w" sizes="(max-width: 760px) 100vw, 40vw"><figcaption>Our plant in Zvirovići</figcaption></figure><figure><img loading="lazy" decoding="async" src="/img/r/pogon_2.webp" alt="Aluminium windows being made in our plant" width="1400" height="1050" srcset="/img/r/pogon_2-800.webp 800w, /img/r/pogon_2.webp 1400w" sizes="(max-width: 760px) 100vw, 40vw"><figcaption>Made to measure</figcaption></figure><figure><img loading="lazy" decoding="async" src="/img/r/pogon_3.webp" alt="Machining aluminium profiles" width="1400" height="1050" srcset="/img/r/pogon_3-800.webp 800w, /img/r/pogon_3.webp 1400w" sizes="(max-width: 760px) 100vw, 40vw"><figcaption>Profile machining</figcaption></figure></div>
   </div>
 </section>
 
@@ -2488,7 +2506,7 @@ footer .opis{margin-top:18px;max-width:34ch}
 <!-- ============ O NAMA ============ -->
 <div class="stranica" data-ruta="o-nama">
 <section class="podglava">
-  <img loading="lazy" decoding="async" src="/img/r/z3_4.webp" alt="" width="1400" height="806" srcset="/img/r/z3_4-800.webp 800w, /img/r/z3_4.webp 1400w" sizes="(max-width: 760px) 100vw, 60vw">
+  <img loading="lazy" decoding="async" src="/img/r/pogon_4.webp" alt="" width="1400" height="1050" srcset="/img/r/pogon_4-800.webp 800w, /img/r/pogon_4.webp 1400w" sizes="(max-width: 760px) 100vw, 60vw">
   <div class="wrap">
     <div class="mrvice"><a href="#en-pocetna">Home</a> / About us</div>
     <h1>From a small workshop to our own production plant in Zvirovići.</h1>
@@ -2498,8 +2516,8 @@ footer .opis{margin-top:18px;max-width:34ch}
 <section class="sekcija">
   <div class="wrap dvostupac">
     <div class="onama-slike pojava">
-      <img loading="lazy" decoding="async" src="/img/r/z5_3.webp" alt="Apartment building in Čapljina with ALU Plast windows" width="1400" height="830" srcset="/img/r/z5_3-800.webp 800w, /img/r/z5_3.webp 1400w" sizes="(max-width: 760px) 100vw, 60vw">
-      <img loading="lazy" decoding="async" class="mala" src="/img/r/brijesta_5.webp" alt="Terrace with a glass balustrade" width="1400" height="936" srcset="/img/r/brijesta_5-800.webp 800w, /img/r/brijesta_5.webp 1400w" sizes="(max-width: 760px) 100vw, 60vw">
+      <img loading="lazy" decoding="async" src="/img/r/pogon_5.webp" alt="ALU Plast production plant in Zvirovići" width="1400" height="1050" srcset="/img/r/pogon_5-800.webp 800w, /img/r/pogon_5.webp 1400w" sizes="(max-width: 760px) 100vw, 60vw">
+      <img loading="lazy" decoding="async" class="mala" src="/img/r/pogon_6.webp" alt="Aluminium window being assembled on the workbench" width="1400" height="1050" srcset="/img/r/pogon_6-800.webp 800w, /img/r/pogon_6.webp 1400w" sizes="(max-width: 760px) 100vw, 60vw">
     </div>
     <div class="pojava">
       <span class="nadnaslov">Our story</span>
@@ -2528,6 +2546,15 @@ footer .opis{margin-top:18px;max-width:34ch}
       <li><span class="god">Systems</span><h3>Salamander and FEAL</h3><p>The bluEvolution 82 PVC system through Valm and FEAL aluminium systems, with Roto and Siegenia hardware.</p></li>
       <li><span class="god">Today</span><h3>1,000+ projects</h3><p>Houses, apartment buildings, hotels and commercial premises in BiH, Croatia and the European Union, with a 10-year warranty.</p></li>
     </ol>
+  </div>
+</section>
+<section class="sekcija sivo">
+  <div class="wrap">
+    <div class="glava-sekcije pojava">
+      <div><span class="nadnaslov">Our plant</span><h2>Every window is made under our roof.</h2></div>
+      <p class="uvod">In our plant in Zvirovići we cut, join and glaze PVC and aluminium joinery. Profile storage, machines and assembly lines are all in one place.</p>
+    </div>
+    <div class="pogon-traka tri pojava" style="margin-top:0"><figure><img loading="lazy" decoding="async" src="/img/r/pogon_7.webp" alt="Assembling aluminium frames in the plant" width="1400" height="1050" srcset="/img/r/pogon_7-800.webp 800w, /img/r/pogon_7.webp 1400w" sizes="(max-width: 760px) 100vw, 40vw"><figcaption>Frame assembly</figcaption></figure><figure><img loading="lazy" decoding="async" src="/img/r/pogon_8.webp" alt="Storage of aluminium and PVC profiles" width="1400" height="1050" srcset="/img/r/pogon_8-800.webp 800w, /img/r/pogon_8.webp 1400w" sizes="(max-width: 760px) 100vw, 40vw"><figcaption>Profile storage</figcaption></figure><figure><img loading="lazy" decoding="async" src="/img/r/pogon_9.webp" alt="Finished PVC windows ready for delivery" width="1400" height="1050" srcset="/img/r/pogon_9-800.webp 800w, /img/r/pogon_9.webp 1400w" sizes="(max-width: 760px) 100vw, 40vw"><figcaption>Ready for delivery</figcaption></figure></div>
   </div>
 </section>
 <section class="sekcija">
